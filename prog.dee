@@ -1,0 +1,17 @@
+init b = 0;
+init a = 2;
+
+def abc(x,  y)
+{
+    if (a || y)
+    {
+        x = 10;
+    }
+
+    init k = x + y;
+
+    return k;
+}
+
+b = abc(1, 2) + 3; 
+EOF

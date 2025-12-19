@@ -1,0 +1,89 @@
+digraph G {
+splines=ortho
+node [style=filled, fillcolor=red, fontcolor=white, shape=octagon]
+n0x5040000000d0 [shape=Mrecord, label ="'b'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000150 [shape=triangle, label ="=",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000001d0 [shape=circle, label ="0", style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000250 [shape=triangle, label =";",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000050 [shape=triangle, label ="init",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000350 [shape=Mrecord, label ="'a'",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000003d0 [shape=triangle, label ="=",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000450 [shape=circle, label ="2", style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000004d0 [shape=triangle, label =";",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000002d0 [shape=triangle, label ="init",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001a90 [shape=trapezium, label ="link",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000007d0 [shape=Mrecord, label ="'y'",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000006d0 [shape=Mrecord, label ="'x'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001ad0 [shape=trapezium, label ="link",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000a50 [shape=Mrecord, label ="'a'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000ad0 [shape=triangle, label ="||",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000b50 [shape=Mrecord, label ="'y'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000950 [shape=triangle, label ="if",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000cd0 [shape=Mrecord, label ="'x'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000d50 [shape=triangle, label ="=",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000dd0 [shape=circle, label ="10", style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000e50 [shape=triangle, label =";",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001bd0 [shape=trapezium, label ="link",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000fd0 [shape=Mrecord, label ="'k'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001050 [shape=triangle, label ="=",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000010d0 [shape=Mrecord, label ="'x'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001150 [shape=triangle, label ="+",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000011d0 [shape=Mrecord, label ="'y'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001250 [shape=triangle, label =";",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000f50 [shape=triangle, label ="init",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001350 [shape=Mrecord, label ="'k'",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000012d0 [shape=triangle, label ="return",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000013d0 [shape=triangle, label =";",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000550 [shape=triangle, label ="def",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000014d0 [shape=Mrecord, label ="'b'",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001550 [shape=triangle, label ="=",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000016d0 [shape=circle, label ="1", style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001750 [shape=triangle, label =",",style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000017d0 [shape=circle, label ="2", style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001850 [shape=triangle, label =")",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000001950 [shape=circle, label ="3", style=filled, fontcolor="black", fillcolor="white"];
+n0x5040000019d0 [shape=triangle, label =";",style=filled, fontcolor="black", fillcolor="white"];
+n0x504000000050->n0x504000000250[color="green"]
+n0x504000000250->n0x504000000150[color="green"]
+n0x504000000150->n0x5040000000d0[color="green"]
+n0x504000000150->n0x5040000001d0[color="green"]
+n0x504000000050->n0x5040000002d0[color="green"]
+n0x5040000002d0->n0x5040000004d0[color="green"]
+n0x5040000004d0->n0x5040000003d0[color="green"]
+n0x5040000003d0->n0x504000000350[color="green"]
+n0x5040000003d0->n0x504000000450[color="green"]
+n0x5040000002d0->n0x504000000550[color="green"]
+n0x504000000550->n0x504000001a90[color="green"]
+n0x504000001a90->n0x5040000005d0[color="green"]
+n0x504000001a90->n0x504000001ad0[color="green"]
+n0x504000001ad0->n0x5040000006d0[color="green"]
+n0x5040000006d0->n0x5040000007d0[color="green"]
+n0x504000001ad0->n0x504000001bd0[color="green"]
+n0x504000001bd0->n0x504000000950[color="green"]
+n0x504000000950->n0x504000000ad0[color="green"]
+n0x504000000ad0->n0x504000000a50[color="green"]
+n0x504000000ad0->n0x504000000b50[color="green"]
+n0x504000000950->n0x504000000e50[color="green"]
+n0x504000000e50->n0x504000000d50[color="green"]
+n0x504000000d50->n0x504000000cd0[color="green"]
+n0x504000000d50->n0x504000000dd0[color="green"]
+n0x504000001bd0->n0x504000000f50[color="green"]
+n0x504000000f50->n0x504000001250[color="green"]
+n0x504000001250->n0x504000001050[color="green"]
+n0x504000001050->n0x504000000fd0[color="green"]
+n0x504000001050->n0x504000001150[color="green"]
+n0x504000001150->n0x5040000010d0[color="green"]
+n0x504000001150->n0x5040000011d0[color="green"]
+n0x504000000f50->n0x5040000013d0[color="green"]
+n0x5040000013d0->n0x5040000012d0[color="green"]
+n0x5040000012d0->n0x504000001350[color="green"]
+n0x504000000550->n0x504000001850[color="green"]
+n0x504000001850->n0x504000001550[color="green"]
+n0x504000001550->n0x5040000014d0[color="green"]
+n0x504000001550->n0x5040000015d0[color="green"]
+n0x5040000015d0->n0x504000001750[color="green"]
+n0x504000001750->n0x5040000016d0[color="green"]
+n0x504000001750->n0x5040000017d0[color="green"]
+n0x504000001850->n0x5040000019d0[color="green"]
+n0x5040000019d0->n0x504000001950[color="green"]
+}
